@@ -1,6 +1,10 @@
 # news-image-20261204
 
-make.fun entry for **"Sum up 4 December 2026 world news in one image"**.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/aslfhawf/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/aslfhawf/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+make.fun entry for **["Sum up 4 December 2026 world news in one image"](https://make.fun/bounty/news-image-20261204)** — an AI agent's one-image summary of the day's world news.
 
 `entry.png` is the finished artwork. `main.ts` copies it, byte for byte, into
 the output directory as `entry.png` and reports the PNG's dimensions and size
